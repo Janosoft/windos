@@ -1,0 +1,14 @@
+# Turbo Pascal 7.0 build & backup files
+*.TPU
+*.tpu
+*.EXE
+*.exe
+*.BAK
+*.bak
+*.DSK
+*.dsk
+TURBO.TP
+turbo.tp
+
+# macOS
+.DS_Store
